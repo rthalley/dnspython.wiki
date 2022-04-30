@@ -20,7 +20,7 @@ nameservers.
    :maxdepth: 1
    :caption: Contents:
 
-   whatsnew
+   What's-New-in-dnspython
    community
    installation
    manual
