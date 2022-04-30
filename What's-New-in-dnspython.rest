@@ -1,7 +1,3 @@
-.. _whatsnew:
-
-What's New in dnspython
-=======================
 
 2.2.1
 -----
